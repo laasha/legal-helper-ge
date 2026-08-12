@@ -1,0 +1,7 @@
+{
+  "name": "Legal Helper GE",
+  "description": "A web application to generate simple legal document templates in Georgian using AI, based on user-provided information. It offers various document types like rental leases, complaint letters, and cooperation agreements.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
